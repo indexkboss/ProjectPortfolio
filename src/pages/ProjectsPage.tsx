@@ -20,19 +20,19 @@ type Category =
   | 'backend'
   | 'data-visualization';
 
-const categories: { key: Category; label: string; icon: string }[] = [
-  { key: 'all', label: 'All', icon: '✦' },
-  { key: 'dev', label: 'Development', icon: '💻' },
-  { key: 'data', label: 'Data Science', icon: '📊' },
-  { key: 'ai', label: 'AI & ML', icon: '🤖' },
-  { key: 'mobile', label: 'Mobile', icon: '📱' },
-  { key: 'LLM', label: 'LLM', icon: '🧠' },
-  { key: 'NLP', label: 'NLP', icon: '💬' },
-  { key: 'computer-vision', label: 'Computer Vision', icon: '👁️' },
-  { key: 'speech-processing', label: 'Speech Processing', icon: '🎙️' },
-  { key: 'web', label: 'Web', icon: '🌐' },
-  { key: 'backend', label: 'Backend', icon: '⚙️' },
-  { key: 'data-visualization', label: 'Data Visualization', icon: '📈' },
+const categories: { key: Category; label: string}[] = [
+  { key: 'all', label: 'All' },
+  { key: 'dev', label: 'Development'},
+  { key: 'data', label: 'Data Science' },
+  { key: 'ai', label: 'AI & ML'},
+  { key: 'mobile', label: 'Mobile' },
+  { key: 'LLM', label: 'LLM' },
+  { key: 'NLP', label: 'NLP' },
+  { key: 'computer-vision', label: 'Computer Vision' },
+  { key: 'speech-processing', label: 'Speech Processing'},
+  { key: 'web', label: 'Web'},
+  { key: 'backend', label: 'Backend'},
+  { key: 'data-visualization', label: 'Data Visualization'},
 ];
 
 type ProjectCategory = Exclude<Category, 'all'>;
@@ -98,15 +98,6 @@ function ProjectCard({ project }: { project: Project }) {
 
         <span className="absolute left-5 top-5 font-mono text-xs text-fg-muted">
           {String(projects.indexOf(project) + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}
-        </span>
-
-        <span className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-base/60 text-base backdrop-blur">
-          {/* {project.icon} */}
-          {project.id === 'sentiment-analysis' ? (
-  <img src={project.icon} alt="" className="h-5 w-5 object-contain" />
-) : (
-  project.icon
-)}
         </span>
 
         <div

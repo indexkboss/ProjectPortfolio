@@ -18,7 +18,6 @@ export type Project = {
   id: string;
   index: string;
   title: string;
-  icon: string;
   tagline: string;
   description: string;
   categories: Category[];
@@ -108,7 +107,6 @@ export const projects: Project[] = [
   id: 'lapmatch',
   index: '01',
   title: 'LapMatch',
-  icon: '💻',
   tagline: 'Find the right laptop for your needs',
   description:
     'A mobile laptop recommendation app combining guided search, technical filters, and graph-based queries to help users find devices that fit their needs and budget.',
@@ -134,7 +132,6 @@ export const projects: Project[] = [
   id: 'prep-ai',
   index: '02',
   title: 'PrepAI',
-  icon: '🎙️',
   tagline: 'Practice interviews. Understand your performance.',
   description:
     'An AI-powered interview simulator combining LLM-based question generation, speech processing, and computer vision to help candidates practice and review their interview performance.',
@@ -172,7 +169,6 @@ export const projects: Project[] = [
   id: 'chatbot-rag',
   index: '03',
   title: 'ChatBot RAG',
-  icon: '🤖',
   tagline: 'Turning documents into an interactive knowledge base.',
   description:
     'A document question-answering assistant that combines semantic search and LLM-powered generation to answer questions about uploaded PDFs.',
@@ -198,7 +194,6 @@ export const projects: Project[] = [
   id: 'sentiment-analysis',
   index: '04',
   title: 'Sentiment Analysis',
-  icon: sentimentIcon,
   tagline: 'Exploring how prompting shapes LLM predictions.',
   description:
     'A prompt engineering experiment comparing zero-shot, few-shot, and chain-of-thought strategies for binary sentiment classification using a locally hosted language model.',
@@ -227,7 +222,6 @@ export const projects: Project[] = [
   id: 'mlp-breast-cancer',
   index: '05',
   title: 'Breast Cancer Classification',
-  icon: '🧬',
   tagline: 'Exploring neural networks for binary classification.',
   description:
     'A PyTorch-based multilayer perceptron that classifies breast tumor samples using numerical diagnostic features from the Wisconsin dataset.',
@@ -251,7 +245,6 @@ export const projects: Project[] = [
   id: 'rnn-sequence-modeling',
   index: '06',
   title: 'Sequence Modeling with RNNs',
-  icon: '🔁',
   tagline: 'Exploring recurrent networks for sequence learning and translation.',
   description:
     'A PyTorch deep learning experiment comparing RNN, LSTM, GRU, and Seq2Seq architectures on English-to-French sequence modeling.',
@@ -275,7 +268,6 @@ export const projects: Project[] = [
   id: 'cnn-computer-vision',
   index: '07',
   title: 'CNN & Computer Vision',
-  icon: '👁️',
   tagline: 'Understanding how neural networks learn visual patterns.',
   description:
     'A PyTorch computer vision study exploring convolutional neural networks for handwritten digit classification on MNIST.',
@@ -299,7 +291,6 @@ export const projects: Project[] = [
   id: 'prompt-engineering',
   index: '08',
   title: 'Prompt Engineering Lab',
-  icon: '🧪',
   tagline: 'Exploring LLM prompting and multimodal AI with Python.',
   description:
     'A hands-on exploration of prompt design, multiple LLM providers, image generation, and aspect-based sentiment analysis.',
@@ -325,7 +316,6 @@ export const projects: Project[] = [
   id: 'meal-finder',
   index: '09',
   title: 'MealFinder',
-  icon: '🍽️',
   tagline: 'Discover recipes. Save your favorites.',
   description:
     'A recipe discovery web application built with ASP.NET Core, integrating Spoonacular for recipe search and details, Firebase Authentication, and SQL Server persistence.',
@@ -352,7 +342,6 @@ export const projects: Project[] = [
   id: 'rag-fundamentals',
   index: '10',
   title: 'RAG Fundamentals',
-  icon: '📄',
   tagline: 'Building a document-grounded question-answering pipeline.',
   description:
     'A Python RAG pipeline combining document processing, semantic search, vector storage, and LLM-based answer generation.',
@@ -377,7 +366,6 @@ export const projects: Project[] = [
   id: 'react-native',
   index: '11',
   title: 'React Native Navigation',
-  icon: '📱',
   tagline: 'Mobile navigation and state management with React Native.',
   description:
     'A mobile application exploring screen navigation, simulated authentication, and centralized state management.',
@@ -400,7 +388,6 @@ export const projects: Project[] = [
   id: 'image-search-engine',
   index: '12',
   title: 'Image Search Engine',
-  icon: '🔍',
   tagline: 'Discover, filter, and collect photography in one place.',
   description:
     'A responsive image discovery application powered by the Unsplash API, featuring advanced filters, favorites, and customizable gallery views.',
