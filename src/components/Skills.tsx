@@ -45,16 +45,16 @@ export default function Skills() {
       // Section background: change `bg-elev` to any color from your theme
       // (e.g. bg-base, bg-line) or an arbitrary one like bg-[#161b2e].
       // className="border-t border-line bg-elev px-6 py-24 md:px-10 md:py-32"
-            className="border-t border-line px-6 py-24 md:px-10 md:py-32"
+      className="border-t border-line px-6 py-24 md:px-10 md:py-32"
 
-    >
+>
       <div className="mx-auto max-w-[1400px]">
         <div className="reveal mb-16 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
             <span className="font-mono text-xs uppercase tracking-[0.25em] text-accent">
               Skills & Technologies
             </span>
-            <h2 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tightest text-fg md:text-7xl">
+            <h2 className="mt-4 font-serif text-3xl leading-[0.95] tracking-tightest text-fg md:text-5xl">
               Toolkit
             </h2>
           </div>
@@ -73,11 +73,11 @@ export default function Skills() {
                 className="reveal group rounded-2xl border border-line bg-base p-8 transition-colors duration-300 hover:border-accent"
                 style={{ transitionDelay: `${i * 60}ms` }}
               >
-                <div className="flex items-center gap-4">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-line-strong bg-elev text-accent transition-colors duration-300 group-hover:border-accent">
-                    <Icon className="h-6 w-6" strokeWidth={1.5} />
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-line-strong bg-elev text-accent transition-colors duration-300 group-hover:border-accent">
+                    <Icon className="h-5 w-5" strokeWidth={1.5} />
                   </div>
-                  <h3 className="font-serif text-2xl text-fg">{group.title}</h3>
+                  <h3 className="font-serif text-lg text-fg md:text-xl">{group.title}</h3>
                 </div>
 
                 <div className="mt-6 flex flex-wrap gap-2">
