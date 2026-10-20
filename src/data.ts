@@ -710,29 +710,27 @@ export const skillGroups: SkillGroup[] = [
       'Data Integration',
     ],
   },
-  {
-    title: 'Tools & Platforms',
-    skills: [
-      'Git',
-      'GitHub',
-      'GitLab',
-      'Docker',
-      'Postman',
-      'Firebase',
-      'Jupyter Notebook',
-      'Google Colab',
-      'VS Code',
-      'Linux',
-      'uv',
-      'Jira',
-      'Taiga',
-      'Kubernetes',
-      'Web Scraping',
-      'Agile',
-      // 'WebGL',
-      // 'GLSL',
-      // 'A* Algorithm',
-      // 'Canvas',
-    ],
+  
+{
+  title: 'Data Engineering & Big Data',
+  skills: [
+    // Data Engineering concepts & architectures
+    'ETL',
+    'Data Integration',
+    'Data Warehousing',
+    'Medallion Architecture',
+    'Lambda Architecture',
+    'Kappa Architecture',
+
+    // Big Data processing
+    'Apache Spark',
+    'Apache Hadoop',
+    'Apache Kafka',
+    'Apache Flink',
+
+    // Storage & data lake
+    'MinIO',
+    'Big Data',
+  ],
   },
 ];
