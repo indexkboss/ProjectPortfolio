@@ -44,7 +44,9 @@ export default function Skills() {
       id="skills"
       // Section background: change `bg-elev` to any color from your theme
       // (e.g. bg-base, bg-line) or an arbitrary one like bg-[#161b2e].
-      className="border-t border-line bg-elev px-6 py-24 md:px-10 md:py-32"
+      // className="border-t border-line bg-elev px-6 py-24 md:px-10 md:py-32"
+            className="border-t border-line px-6 py-24 md:px-10 md:py-32"
+
     >
       <div className="mx-auto max-w-[1400px]">
         <div className="reveal mb-16 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
